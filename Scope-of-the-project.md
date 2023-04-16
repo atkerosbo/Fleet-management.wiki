@@ -5,18 +5,18 @@ Automatic - notifying when a vehicle reaches its maintenance threshold.
 Manual - scheduling maintenance upon users request
 History tracking - displays the vehicle maintenance history 
 
-## fuel tracking
+## Fuel tracking
 Fuel tracking
 Fuel efficiency
 Fuel cards
 
 
-## route planning
+## Route planning
 Route optimization: 
 The software uses algorithms and machine learning models to optimize routes based on various factors, such as minimizing travel time or maximizing fuel efficiency.
 
-## driver management
+## Driver management
 Tracks the driver and its habbits
 
-## and vehicle tracking.
+## Vehicle tracking.
 Tracks the vehicle and its routes, efficiency, stop times and drive times
