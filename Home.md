@@ -5,7 +5,7 @@ In the transportation industry, managing a fleet of vehicles is a crucial task. 
 
 ## Objective: 
 The objective of this project is to build a predictive maintenance model using machine learning algorithms that can identify potential maintenance needs before a breakdown occurs, and recommend appropriate maintenance actions to ensure maximum uptime and reduced costs.
-Defining the scope of the project: 
+## Defining the scope of the project: 
 
 - maintenance scheduling
 - fuel tracking
