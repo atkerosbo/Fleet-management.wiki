@@ -1,19 +1,10 @@
 Welcome to the Fleet-management wiki!
 
-Fleet management software: Fleet management software can provide data on maintenance schedules, service records, vehicle history, and performance metrics such as fuel consumption, engine hours, and odometer readings.
+## Problem Statement: 
+In the transportation industry, managing a fleet of vehicles is a crucial task. One of the key challenges is maintaining the vehicles and minimizing downtime due to breakdowns. Unscheduled downtime can lead to lost revenue, increased maintenance costs, and a reduction in customer satisfaction. Predictive maintenance aims to solve this problem by identifying potential maintenance needs proactively, before a breakdown occurs, and scheduling maintenance to minimize downtime and cost.
 
-Onboard vehicle sensors: Vehicles can be equipped with various sensors that can monitor engine oil pressure, coolant temperature, brake pad wear, tire pressure, fuel consumption, engine RPM, and other relevant parameters.
-
-Historical repair records: Historical repair records can provide data on the types of repairs that have been performed on the vehicles, the frequency of repairs, and the associated costs.
-
-Driver behavior data: Data on driver behavior such as acceleration, braking, and speed can be collected from onboard sensors or telematics devices and can be used to identify potential maintenance needs.
-
-Weather data: Weather data can provide insights into the operating conditions of the vehicles and can be used to predict potential maintenance needs related to weather-related wear and tear.
-
-Maintenance logs: Maintenance logs can provide data on the specific maintenance tasks performed on each vehicle, the dates of service, and the associated costs.
-
-Warranty claims data: Warranty claims data can provide insights into the types of repairs that have been needed on each vehicle and can be used to identify potential maintenance needs.
-
+## Objective: 
+The objective of this project is to build a predictive maintenance model using machine learning algorithms that can identify potential maintenance needs before a breakdown occurs, and recommend appropriate maintenance actions to ensure maximum uptime and reduced costs.
 Defining the scope of the project: 
 
 - maintenance scheduling
