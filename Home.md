@@ -13,27 +13,25 @@ The objective of this project is to build a predictive maintenance model using m
 - driver management
 - and vehicle tracking.
 
-Identify the technology stack: Python, Django, and PostgreSQL.
+### Technology stack: 
+Python, Django, and PostgreSQL.
 
-Designing the user interface:
-
-
-Building the database:
-
-Build the back-end: 
-includes the logic for scheduling maintenance, tracking fuel usage, and managing vehicles and drivers.
-
-Build the front-end: 
+### User interface:
 HTML, CSS, and JavaScript to build the front-end of the software, which includes the user interface for interacting with the back-end.
+
+
+### Database:
+
+### The back-end: 
+includes the logic for scheduling maintenance, tracking fuel usage, and managing vehicles and drivers.
  
-Test the software: 
+### Test the software: 
 
-- End to end
-- functional testing
-- negative testing
+* End to end
+* functional testing
+* negative testing
 
+### Deploy the software: 
 
-Deploy the software: 
-
-Maintain and update the software: 
+### Maintain and update the software: 
 maintenance and update
