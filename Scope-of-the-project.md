@@ -1,14 +1,14 @@
 Defining the each modules, that would provide value to the user:
 ## Maintenance scheduling
 We can differentiate two types of appointments.
-Automatic - notifying when a vehicle reaches its maintenance threshold.
-Manual - scheduling maintenance upon users request
-History tracking - displays the vehicle maintenance history 
+* Automatic - notifying when a vehicle reaches its maintenance threshold.
+* Manual - scheduling maintenance upon users request
+* History tracking - displays the vehicle maintenance history 
 
 ## Fuel tracking
-Fuel tracking
-Fuel efficiency
-Fuel cards
+* Fuel tracking
+* Fuel efficiency
+* Fuel cards
 
 
 ## Route planning
