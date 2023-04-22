@@ -17,10 +17,11 @@ The objective of this project is to build a predictive maintenance model using m
 Python, Django, and PostgreSQL.
 
 ### User interface:
-HTML, CSS, and JavaScript to build the front-end of the software, which includes the user interface for interacting with the back-end.
+Initially I will use tkinter to build the front-end of the software, which includes the user interface for interacting with the back-end.
 
 
 ### Database:
+MS SQL database locally installed
 
 ### The back-end: 
 includes the logic for scheduling maintenance, tracking fuel usage, and managing vehicles and drivers.
