@@ -18,10 +18,13 @@ At this moment, finding a simple yet reliable dataset to train the prediction mo
 Manufacturing a data set for now will sufice, the following parameters will be measured.
 
 failure | Fuel Consuption per 100 km | Avarage RPM | Km on the Clock | Oil Pressure Warning | Battery Warning | vehicle_warning | Break Wear
-0 | 18 | 3277 | 250333 | 1 | 0 | 0 | 1
-0 | 15 | 1638 | 108819 | 1 | 0 | 1 | 0
-0 | 19 | 2966 | 220996 | 1 | 0 | 0 | 1
-0 | 19 | 3707 | 35373 | 1 | 0 | 1 | 0
-0 | 14 | 3817 | 283921 | 1 | 1 | 0
+
+![image](https://user-images.githubusercontent.com/109671579/235298866-43caf958-c2c9-4573-adf7-457b03e86b66.png)
+
+The prediction model is a coefficient multiplier that shortens or lengthens the suggested factory service interval.
+
+A work in progress is finding a way to train a more accurate model:
+
+![image](https://user-images.githubusercontent.com/109671579/235298933-a2a9b38f-dd9a-4473-a8ba-15ca48280540.png)
 
 
